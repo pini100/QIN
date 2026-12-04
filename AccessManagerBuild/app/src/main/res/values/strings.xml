@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Accessibility Manager</string>
+    <string name="empty">No accessibility services found</string>
+    <string name="no_permission">Missing WRITE_SECURE_SETTINGS. Install the app as a system app.</string>
+</resources>
